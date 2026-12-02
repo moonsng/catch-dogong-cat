@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#153c32">
+
+  <title>도공냥이를 잡아라!</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="top-header">
+    <div class="brand">DOGONG CAT ADVENTURE</div>
+    <button id="collection-btn" class="collection-btn">
+      🏆 나의 도감
+    </button>
+  </header>
+
+  <main class="container">
+
+    <!-- 메인 화면 -->
+    <section id="home-screen" class="screen">
+
+      <div class="hero">
+        <div class="hero-label">HIGHWAY SAFETY PROJECT</div>
+
+        <h1>도공냥이를<br>잡아라!</h1>
+
+        <p>
+          전국 휴게소에 숨어 있는<br>
+          도공냥이를 찾아 안전 퀴즈에 도전하세요!
+        </p>
+
+        <div class="mascot">🐱</div>
+
+        <div class="start-guide">
+          📍 휴게소 QR코드를 스캔하면<br>
+          해당 휴게소의 도공냥이를 만날 수 있어요.
+        </div>
+      </div>
+
+      <button id="demo-btn" class="primary-btn">
+        체험하기
+      </button>
+
+    </section>
+
+
+    <!-- 휴게소 및 캐릭터 화면 -->
+    <section id="station-screen" class="screen hidden">
+
+      <div class="station-card">
+        <span class="tag">CURRENT REST AREA</span>
+        <h2 id="station-name">휴게소 이름</h2>
+        <p id="station-route">노선 정보</p>
+      </div>
+
+      <div class="character-card">
+        <div class="character-image">🐱</div>
+        <h2 id="cat-name">도공냥이</h2>
+        <p id="cat-description">
+          나를 잡으려면 안전 퀴즈를 풀어봐!
+        </p>
+
+        <div id="caught-status"></div>
+      </div>
+
+      <button id="quiz-start-btn" class="primary-btn">
+        안전 퀴즈 도전하기
+      </button>
+
+    </section>
+
+
+    <!-- 퀴즈 화면 -->
+    <section id="quiz-screen" class="screen hidden">
+
+      <div class="quiz-header">
+        <span>ROAD SAFETY QUIZ</span>
+        <span id="quiz-progress">QUESTION 1</span>
+      </div>
+
+      <div class="quiz-card">
+        <div class="quiz-icon">🚦</div>
+
+        <h2 id="question">
+          도로안전 퀴즈 질문
+        </h2>
+
+        <div id="answer-list" class="answer-list">
+        </div>
+      </div>
+
+      <p id="quiz-feedback"></p>
+
+    </section>
+
+
+    <!-- 포획 성공 화면 -->
+    <section id="result-screen" class="screen hidden">
+
+      <div class="result-card">
+        <div class="success-icon">🎉</div>
+
+        <h1 id="result-title">
+          포획 성공!
+        </h1>
+
+        <div class="result-character">🐱</div>
+
+        <h2 id="result-cat-name">
+          도공냥이
+        </h2>
+
+        <p id="result-message">
+          새로운 도공냥이를 획득했습니다!
+        </p>
+
+        <button id="result-collection-btn"
+                class="primary-btn">
+          나의 도감 확인하기
+        </button>
+
+        <button id="home-btn" class="secondary-btn">
+          메인으로 돌아가기
+        </button>
+      </div>
+
+    </section>
+
+
+    <!-- 도감 화면 -->
+    <section id="collection-screen" class="screen hidden">
+
+      <div class="collection-header">
+        <h2>🐱 나의 도공냥이 도감</h2>
+        <p>전국 휴게소에서 만난 친구들</p>
+      </div>
+
+      <div class="collection-summary">
+        <strong id="collection-count">0</strong>
+        <span>마리 획득</span>
+      </div>
+
+      <div id="collection-list"
+           class="collection-list">
+      </div>
+
+      <button id="collection-home-btn"
+              class="secondary-btn">
+        돌아가기
+      </button>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>도공냥이를 잡아라! · Innovation Project</p>
+    <p>본 서비스는 공공데이터 활용 프로토타입입니다.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+
+</body>
+</html>
